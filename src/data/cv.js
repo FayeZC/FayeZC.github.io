@@ -243,6 +243,28 @@ export const experience = [
   },
 ]
 
+// Industry roles, kept apart from research experience as on the CV.
+export const industry = {
+  heading: { en: 'Industry Experience', zh: '行业经历' },
+  items: [
+    {
+      title: {
+        en: 'Software Engineering Intern, Inspur',
+        zh: '浪潮集团 软件工程实习生',
+      },
+      when: { en: 'Summer 2022', zh: '2022 年暑期' },
+      where: { en: 'Jinan, China', zh: '中国济南' },
+      role: { en: 'Backend development', zh: '后端开发' },
+      bullets: [
+        {
+          en: 'Built backend logic and business services for intelligent inbound and outbound operations in large-scale warehouses.',
+          zh: '为大型仓库的智慧出入库搭建后端逻辑与相关业务。',
+        },
+      ],
+    },
+  ],
+}
+
 export const teaching = [
   {
     when: { en: 'Fall 2026', zh: '2026 秋' },

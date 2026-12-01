@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro'
 import { profile, education, interests } from '../../data/site.js'
-import { awards, experience, teaching, service, skills } from '../../data/cv.js'
+import { awards, experience, industry, teaching, service, skills } from '../../data/cv.js'
 import { publications, me } from '../../data/publications.js'
 import { ui, pick } from '../../i18n/index.js'
 
@@ -91,6 +91,27 @@ const written = publications
       <h2>{t.researchExp}</h2>
       {
         experience.map((job) => (
+          <article class="job">
+            <h3>{pick(job.title, lang)}</h3>
+            <span class="pixel when">{pick(job.when, lang)}</span>
+            <p class="job-role">{pick(job.role, lang)}</p>
+            <p class="job-where">{pick(job.where, lang)}</p>
+            <ul>
+              {job.bullets.map((b) => (
+                <li>{pick(b, lang)}</li>
+              ))}
+            </ul>
+          </article>
+        ))
+      }
+    </div>
+  </section>
+
+  <section>
+    <div class="panel">
+      <h2>{pick(industry.heading, lang)}</h2>
+      {
+        industry.items.map((job) => (
           <article class="job">
             <h3>{pick(job.title, lang)}</h3>
             <span class="pixel when">{pick(job.when, lang)}</span>
