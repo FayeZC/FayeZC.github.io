@@ -25,6 +25,22 @@ export const me = 'Zhang, C.'
 // <EmailReveal>, but these are the boards as they were shown.
 export const publications = [
   {
+    year: 2027,
+    authors: ['Zhang, C.', 'Ji, P.'],
+    title: 'Toward Responsible Agentic AI Systems: Measuring the Audit Evidence Behind Agent Actions in the Cloud',
+    venue: 'To appear in International Conference on Computing, Networking and Communications (ICNC 2027)',
+    short: 'ICNC',
+    links: {},
+  },
+  {
+    year: 2027,
+    authors: ['Qi, J.', 'Zhang, C.', 'Zhang, Z.', 'Ji, P.'],
+    title: 'Cyberpunk Range: A Running Enterprise Network for Evaluating Cyber Defense Policies',
+    venue: 'To appear in International Conference on Computing, Networking and Communications (ICNC 2027)',
+    short: 'ICNC',
+    links: {},
+  },
+  {
     year: 2026,
     authors: ['Zhang, C.', 'Ji, P.', 'Zhang, Z.'],
     title: '“We Have Never Been Attacked”: Unpacking the Illusion of Cybersecurity in Small Business',

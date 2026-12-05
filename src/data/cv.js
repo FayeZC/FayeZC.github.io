@@ -45,8 +45,8 @@ export const experience = [
     when: { en: 'Sep 2026 – Present', zh: '2026.09 – 至今' },
     where: { en: 'New York, NY', zh: '美国纽约' },
     role: {
-      en: 'Supervisor: Prof. Ping Ji · Paper under review',
-      zh: '导师：纪平教授 · 论文审稿中',
+      en: 'Supervisor: Prof. Ping Ji · To appear in ICNC 2027',
+      zh: '导师：纪平教授 · 论文将发表于 ICNC 2027',
     },
     bullets: [
       {
@@ -58,8 +58,8 @@ export const experience = [
         zh: '发现即使开启全部日志，云平台记录也只把 agent 的行为归到凭证而非 agent 本身，且无法把一次操作与其背后的模型决策关联起来；而公开项目中连现有记录都很少开启。',
       },
       {
-        en: 'Designed a tamper-evident agent-side record that links each action to its decision through identifiers that provider logs also carry, and validated it against provider records on both clouds; paper under review.',
-        zh: '设计了一种防篡改的 agent 端记录，借助云平台日志同样携带的标识符把每次操作与其决策关联起来，并在两个云平台上与平台记录完成交叉验证；论文审稿中。',
+        en: 'Designed a tamper-evident agent-side record that links each action to its decision through identifiers that provider logs also carry, and validated it against provider records on both clouds; to appear in ICNC 2027.',
+        zh: '设计了一种防篡改的 agent 端记录，借助云平台日志同样携带的标识符把每次操作与其决策关联起来，并在两个云平台上与平台记录完成交叉验证；论文将发表于 ICNC 2027。',
       },
     ],
   },
