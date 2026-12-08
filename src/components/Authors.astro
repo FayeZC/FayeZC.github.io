@@ -1,0 +1,13 @@
+---
+// One author line for every publication list. Names in `equal` get an
+// asterisk, and a short note says what it means.
+import { me } from '../data/publications.js'
+const { authors, equal = [], lang = 'en' } = Astro.props
+const note = lang === 'zh' ? '（*共同第一作者）' : ' (*equal contribution)'
+---
+{authors.map((a, i) => (
+  <>
+    {i > 0 && ', '}
+    {a === me ? <strong class="author-self">{a}{equal.includes(a) && '*'}</strong> : <>{a}{equal.includes(a) && '*'}</>}
+  </>
+))}{equal.length > 0 && <span class="equal-note">{note}</span>}

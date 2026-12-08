@@ -35,6 +35,8 @@ export const publications = [
   {
     year: 2027,
     authors: ['Qi, J.', 'Zhang, C.', 'Zhang, Z.', 'Ji, P.'],
+    // Co-first authors.
+    equal: ['Qi, J.', 'Zhang, C.'],
     title: 'Cyberpunk Range: A Running Enterprise Network for Evaluating Cyber Defense Policies',
     venue: 'To appear in International Conference on Computing, Networking and Communications (ICNC 2027)',
     short: 'ICNC',

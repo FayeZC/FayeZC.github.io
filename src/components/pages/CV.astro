@@ -1,4 +1,5 @@
 ---
+import Authors from '../Authors.astro'
 import Base from '../../layouts/Base.astro'
 import { profile, education, interests } from '../../data/site.js'
 import { awards, experience, industry, teaching, service, skills } from '../../data/cv.js'
@@ -139,12 +140,7 @@ const written = publications
             <li>
               <span class="pub-title">{p.title}</span>
               <span class="pub-authors">
-                {p.authors.map((a, i) => (
-                  <>
-                    {i > 0 && ', '}
-                    {a === me ? <strong class="author-self">{a}</strong> : a}
-                  </>
-                ))}
+                <Authors authors={p.authors} equal={p.equal} lang={lang} />
               </span>
               <span class="pub-venue">
                 {p.venue} · {p.year}
