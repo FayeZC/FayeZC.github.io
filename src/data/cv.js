@@ -65,28 +65,6 @@ export const experience = [
   },
   {
     title: {
-      en: 'Hidee: A Local Privacy Checkpoint for AI Agents',
-      zh: 'Hidee：面向 AI Agent 的本地隐私检查工具',
-    },
-    when: { en: 'Nov 2026 – Present', zh: '2026.11 – 至今' },
-    where: { en: 'New York, NY', zh: '美国纽约' },
-    role: {
-      en: 'Supervisor: Prof. Ping Ji · Open-source tool (hidee.net) · Workshop paper (AAAI-27)',
-      zh: '导师：纪平教授 · 开源工具（hidee.net）· 研讨会论文（AAAI-27）',
-    },
-    bullets: [
-      {
-        en: 'Designed and built Hidee, a local privacy checkpoint that shows people what an AI agent is about to send to external services before the data leaves their computer.',
-        zh: '设计并开发 Hidee：一款本地隐私检查工具，在数据离开用户电脑之前，向用户展示 AI agent 即将发送到外部服务的内容。',
-      },
-      {
-        en: 'Users decide what may be shared, and Hidee keeps a record of each session on their own machine; released as open source with downloads at hidee.net.',
-        zh: '由用户决定哪些信息可以发出，并在用户本地保留每次会话的记录；已开源，可在 hidee.net 下载。',
-      },
-    ],
-  },
-  {
-    title: {
       en: 'Usable Security for Small Businesses',
       zh: '小型企业的可用安全',
     },
@@ -108,32 +86,6 @@ export const experience = [
       {
         en: 'Derived design implications for small AI-enabled teams, such as default-on audit signals and clear cloud responsibility boundaries; USENIX SOUPS 2026 poster, full paper under review.',
         zh: '据此为小型 AI 团队提出设计建议，如默认开启的审计信号与清晰的云服务责任边界；成果发表为 USENIX SOUPS 2026 海报，完整论文审稿中。',
-      },
-    ],
-  },
-  {
-    title: {
-      en: 'OPAL: Open Platform for Adaptive Learning',
-      zh: 'OPAL：开放式自适应学习平台',
-    },
-    when: { en: 'Sep 2026 – Present', zh: '2026.09 – 至今' },
-    where: { en: 'New York, NY', zh: '美国纽约' },
-    role: {
-      en: 'PI: Prof. Ping Ji · Designer and developer',
-      zh: '项目负责人：纪平教授 · 设计与开发',
-    },
-    bullets: [
-      {
-        en: 'Designed and built OPAL (Open Platform for Adaptive Learning): open to any course, because teachers bring their own slides and notes, and adaptive, because each student\'s practice follows their own mastery. In use at Hunter College and several secondary schools.',
-        zh: '设计并开发 OPAL（Open Platform for Adaptive Learning，开放式自适应学习平台）：开放，是因为任何课程都能使用，教师上传自己的课件和笔记即可；自适应，是因为每个学生的练习都跟随自己的掌握程度调整。已在 Hunter College 及多所中学投入使用。',
-      },
-      {
-        en: 'For teachers: AI-drafted quizzes in which every question cites its source in the course materials, a review step so nothing reaches students without approval, and analytics showing which concepts the class struggles with.',
-        zh: '面向教师：由 AI 起草测验，每道题都注明在课程材料中的出处；所有内容经教师审核后才会发给学生；并通过数据分析展示全班在哪些知识点上遇到困难。',
-      },
-      {
-        en: 'For students: self-paced practice that tracks mastery of each concept, points to weak spots, and never affects grades.',
-        zh: '面向学生：按自己的节奏练习，系统追踪每个知识点的掌握情况、指出薄弱环节，且练习不计入成绩。',
       },
     ],
   },
@@ -186,22 +138,6 @@ export const experience = [
     ],
   },
   {
-    title: { en: 'AeDA Platform Development', zh: 'AeDA 平台开发' },
-    when: { en: 'Sep 2024 – Present', zh: '2024.09 – 至今' },
-    where: { en: 'New York, NY', zh: '美国纽约' },
-    role: { en: 'Supervisor: Prof. Ping Ji', zh: '导师：纪平教授' },
-    bullets: [
-      {
-        en: 'Full-stack developer for AeDA (Attainable eDucation for All), an AI-powered platform that generates personalized, goal-oriented learning paths.',
-        zh: '担任 AeDA（Attainable eDucation for All）的全栈开发；该平台用 AI 生成个性化、目标导向的学习路径。',
-      },
-      {
-        en: 'Designed and built the mobile app and web portal, and architected the platform\'s data storage on Google Cloud Platform.',
-        zh: '设计并实现移动端与 Web 端，并在 Google Cloud Platform 上设计了平台的数据存储架构。',
-      },
-    ],
-  },
-  {
     title: {
       en: 'Knowledge Tracing for Personalized Learning',
       zh: '面向个性化学习的知识追踪',
@@ -238,6 +174,100 @@ export const experience = [
       {
         en: 'Digitized Traditional Chinese Medicine manuscripts through image preprocessing, optical character recognition, and structured data annotation.',
         zh: '通过图像预处理、光学字符识别与结构化数据标注，参与中医古籍数字化。',
+      },
+    ],
+  },
+]
+
+// Products, kept apart from research experience as on the CV.
+export const projects = [
+  {
+    title: {
+      en: 'Hidee: A Local Privacy Checkpoint for AI Agents',
+      zh: 'Hidee：面向 AI Agent 的本地隐私检查工具',
+    },
+    when: { en: 'Nov 2026 – Present', zh: '2026.11 – 至今' },
+    where: { en: 'New York, NY', zh: '美国纽约' },
+    role: {
+      en: 'Designer and developer · Supervisor: Prof. Ping Ji',
+      zh: '设计与开发 · 导师：纪平教授',
+    },
+    link: { href: 'https://hidee.net', label: 'hidee.net' },
+    bullets: [
+      {
+        en: 'Designed and built Hidee, a local privacy checkpoint that shows people what an AI agent is about to send to external services before the data leaves their computer.',
+        zh: '设计并开发 Hidee：一款本地隐私检查工具，在数据离开用户电脑之前，向用户展示 AI agent 即将发送到外部服务的内容。',
+      },
+      {
+        en: 'Users decide what may be shared, and Hidee keeps a record of each session on their own machine; released as open source, with a workshop paper at AAAI-27 (Loyal Agents).',
+        zh: '由用户决定哪些信息可以发出，并在用户本地保留每次会话的记录；已开源，相关论文发表于 AAAI-27（Loyal Agents 研讨会）。',
+      },
+    ],
+  },
+  {
+    title: {
+      en: 'OPAL: Open Platform for Adaptive Learning',
+      zh: 'OPAL：开放式自适应学习平台',
+    },
+    when: { en: 'Sep 2026 – Present', zh: '2026.09 – 至今' },
+    where: { en: 'New York, NY', zh: '美国纽约' },
+    role: {
+      en: 'PI: Prof. Ping Ji · Designer and developer',
+      zh: '项目负责人：纪平教授 · 设计与开发',
+    },
+    link: { href: 'https://opall.ai', label: 'opall.ai' },
+    bullets: [
+      {
+        en: 'Designed and built OPAL (Open Platform for Adaptive Learning): open to any course, because teachers bring their own slides and notes, and adaptive, because each student\'s practice follows their own mastery. In use at Hunter College and several secondary schools.',
+        zh: '设计并开发 OPAL（Open Platform for Adaptive Learning，开放式自适应学习平台）：开放，是因为任何课程都能使用，教师上传自己的课件和笔记即可；自适应，是因为每个学生的练习都跟随自己的掌握程度调整。已在 Hunter College 及多所中学投入使用。',
+      },
+      {
+        en: 'For teachers: AI-drafted quizzes in which every question cites its source in the course materials, a review step so nothing reaches students without approval, and analytics showing which concepts the class struggles with.',
+        zh: '面向教师：由 AI 起草测验，每道题都注明在课程材料中的出处；所有内容经教师审核后才会发给学生；并通过数据分析展示全班在哪些知识点上遇到困难。',
+      },
+      {
+        en: 'For students: self-paced practice that tracks mastery of each concept, points to weak spots, and never affects grades.',
+        zh: '面向学生：按自己的节奏练习，系统追踪每个知识点的掌握情况、指出薄弱环节，且练习不计入成绩。',
+      },
+    ],
+  },
+  {
+    title: {
+      en: 'AeDA Works: AI Interview Preparation',
+      zh: 'AeDA Works：AI 面试准备',
+    },
+    when: { en: 'Mar 2026 – Present', zh: '2026.03 – 至今' },
+    where: { en: 'New York, NY', zh: '美国纽约' },
+    role: { en: 'Designer and developer', zh: '设计与开发' },
+    link: { href: 'https://works.aedaversity.com', label: 'works.aedaversity.com' },
+    bullets: [
+      {
+        en: 'Built AeDA Works, which turns a job description into an interview preparation guide by combining public job-market demand with real candidates\' interview pathways.',
+        zh: '开发 AeDA Works：输入职位描述，结合公开的招聘市场需求与真实候选人的面试经历，生成面试准备指南。',
+      },
+      {
+        en: 'Built its data pipeline: public job posts and interview experiences structured with Gemini on Vertex AI, embedded, and stored in Cloud SQL PostgreSQL with pgvector for similarity search.',
+        zh: '搭建数据流水线：用 Vertex AI 上的 Gemini 对公开职位与面试经历做结构化处理，生成向量后存入带 pgvector 的 Cloud SQL PostgreSQL，用于相似度检索。',
+      },
+    ],
+  },
+  {
+    title: {
+      en: 'AeDA Learns: Personalized Learning Paths',
+      zh: 'AeDA Learns：个性化学习路径',
+    },
+    when: { en: 'Sep 2024 – Present', zh: '2024.09 – 至今' },
+    where: { en: 'New York, NY', zh: '美国纽约' },
+    role: { en: 'Supervisor: Prof. Ping Ji · Full-stack developer', zh: '导师：纪平教授 · 全栈开发' },
+    link: { href: 'https://aedaversity.com', label: 'aedaversity.com' },
+    bullets: [
+      {
+        en: 'Full-stack developer for AeDA (Attainable eDucation for All), an AI-powered platform that generates personalized, goal-oriented learning paths.',
+        zh: '担任 AeDA（Attainable eDucation for All）的全栈开发；该平台用 AI 生成个性化、目标导向的学习路径。',
+      },
+      {
+        en: 'Designed and built the mobile app and web portal, and architected the platform\'s data storage on Google Cloud Platform.',
+        zh: '设计并实现移动端与 Web 端，并在 Google Cloud Platform 上设计了平台的数据存储架构。',
       },
     ],
   },

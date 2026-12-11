@@ -3,7 +3,7 @@
 // asterisk, and a short note says what it means.
 import { me } from '../data/publications.js'
 const { authors, equal = [], lang = 'en' } = Astro.props
-const note = lang === 'zh' ? '（*共同第一作者）' : ' (*equal contribution)'
+const note = lang === 'zh' ? '（*共同第一作者，按姓氏字母排序）' : ' (*equal contribution; authors listed alphabetically)'
 ---
 {authors.map((a, i) => (
   <>

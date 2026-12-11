@@ -2,7 +2,7 @@
 import Authors from '../Authors.astro'
 import Base from '../../layouts/Base.astro'
 import { profile, education, interests } from '../../data/site.js'
-import { awards, experience, industry, teaching, service, skills } from '../../data/cv.js'
+import { awards, experience, projects, industry, teaching, service, skills } from '../../data/cv.js'
 import { publications, me } from '../../data/publications.js'
 import { ui, pick } from '../../i18n/index.js'
 
@@ -96,6 +96,30 @@ const written = publications
             <h3>{pick(job.title, lang)}</h3>
             <span class="pixel when">{pick(job.when, lang)}</span>
             <p class="job-role">{pick(job.role, lang)}</p>
+            <p class="job-where">{pick(job.where, lang)}</p>
+            <ul>
+              {job.bullets.map((b) => (
+                <li>{pick(b, lang)}</li>
+              ))}
+            </ul>
+          </article>
+        ))
+      }
+    </div>
+  </section>
+
+  <section>
+    <div class="panel">
+      <h2>{lang === 'zh' ? '项目' : 'Projects'}</h2>
+      {
+        projects.map((job) => (
+          <article class="job">
+            <h3>{pick(job.title, lang)}</h3>
+            <span class="pixel when">{pick(job.when, lang)}</span>
+            <p class="job-role">
+              {pick(job.role, lang)}
+              {job.link && <> · <a href={job.link.href}>{job.link.label}</a></>}
+            </p>
             <p class="job-where">{pick(job.where, lang)}</p>
             <ul>
               {job.bullets.map((b) => (
