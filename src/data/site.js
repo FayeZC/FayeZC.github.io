@@ -160,8 +160,8 @@ export const news = [
   {
     date: '2026-10',
     body: {
-      en: 'Passed my Second Exam at the CUNY Graduate Center! Thank you to all my committee members.',
-      zh: '通过了纽约市立大学研究生中心的 Second Exam！感谢所有委员会成员。',
+      en: 'Passed my Second Exam (Ph.D. qualifying exam) at the CUNY Graduate Center! Thank you to all my committee members.',
+      zh: '通过了纽约市立大学研究生中心的 Second Exam（博士资格考试）！感谢所有委员会成员。',
     },
   },
   {
