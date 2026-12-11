@@ -1163,3 +1163,24 @@ button {
  .void-footer {padding:24px 22px;gap:14px;}
  .footer-note {line-height:1.8;}
 }
+
+/* Phones: the first screen has no room for the artwork, so a few pieces
+   reappear down the page beside section labels, alternating size and angle.
+   Decorative only; hidden from wider screens, where the field shows them. */
+.m-accent {display:none;}
+@media(max-width:650px){
+ .m-accent {display:block;height:auto;pointer-events:none;}
+ .news-node .node-label,.education-node .node-label {flex-direction:row;align-items:flex-end;justify-content:space-between;}
+ .m-accent--news {width:96px;margin-right:6px;transform:rotate(-8deg);}
+ .m-accent--edu {width:62px;margin-right:30px;transform:rotate(10deg);}
+ .publications-node .node-label {position:relative;top:auto;}
+ .publications-node .publication-cube {display:block;position:absolute;right:16px;top:-18px;width:66px;margin:0;transform:rotate(6deg);}
+ .contact-node {position:relative;}
+ .m-accent--contact {position:absolute;right:4px;top:-12px;width:78px;transform:rotate(-14deg);}
+ .m-accent {animation:m-accent-float 9s ease-in-out infinite;}
+ .m-accent--edu {animation-duration:11s;animation-delay:-3s;}
+ .m-accent--contact {animation-duration:13s;animation-delay:-6s;}
+}
+@keyframes m-accent-float {0%,100%{translate:0 0}50%{translate:0 -5px}}
+@media(prefers-reduced-motion:reduce){.m-accent{animation:none;}}
+.motion-paused .m-accent {animation-play-state:paused;}
