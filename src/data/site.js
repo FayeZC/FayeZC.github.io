@@ -140,6 +140,13 @@ export const interests = [
 // Newest first.
 export const news = [
   {
+    date: '2026-12',
+    body: {
+      en: ['Our paper “Hidee: User-Side Control and Independent Evidence for AI Agents” was accepted to AAAI-27 (', { text: 'Who Does Your AI Agent Work For? A Workshop on Loyal Agents', href: 'https://loyalagents.github.io/aaai27/' }, ') as a lightning talk and poster!'],
+      zh: ['好消息！我们的论文 “Hidee: User-Side Control and Independent Evidence for AI Agents” 被 AAAI-27（', { text: 'Who Does Your AI Agent Work For? A Workshop on Loyal Agents', href: 'https://loyalagents.github.io/aaai27/' }, '）接收，将以闪电报告和海报的形式展示！'],
+    },
+  },
+  {
     date: '2026-11',
     body: {
       en: 'Hidee is now online! We believe that people who use AI agents have the right to see where their data goes. Hidee, a local privacy checkpoint for AI agents, shows users what an agent is about to send to external services, lets them decide what may be shared, and keeps a record of each session on their own computer.',

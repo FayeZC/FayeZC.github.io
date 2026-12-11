@@ -27,6 +27,14 @@ export const publications = [
   {
     year: 2027,
     authors: ['Zhang, C.', 'Ji, P.'],
+    title: 'Hidee: User-Side Control and Independent Evidence for AI Agents',
+    venue: 'Who Does Your AI Agent Work For? A Workshop on Loyal Agents at AAAI-27 (LoyalAgents 2027), Lightning Talk and Poster',
+    short: 'LoyalAgents @ AAAI',
+    links: {},
+  },
+  {
+    year: 2027,
+    authors: ['Zhang, C.', 'Ji, P.'],
     title: 'Toward Responsible Agentic AI Systems: Measuring the Audit Evidence Behind Agent Actions in the Cloud',
     venue: 'To appear in International Conference on Computing, Networking and Communications (ICNC 2027)',
     short: 'ICNC',

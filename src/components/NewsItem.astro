@@ -9,7 +9,13 @@ const { item, lang, hidden = false } = Astro.props
 <li hidden={hidden} data-older={hidden ? '' : undefined}>
   <time datetime={item.date}>{item.date}</time>
   <span>
-    {pick(item.body, lang)}
+    {
+      // A body is either plain text or a list of parts, where a part can be
+      // { text, href } to link a phrase inside the sentence.
+      [].concat(pick(item.body, lang)).map((part) =>
+        typeof part === 'string' ? part : <a href={part.href}>{part.text}</a>
+      )
+    }
     {item.link && <a class="news-link" href={item.link.href}>{item.link.label}</a>}
     {item.logo && <img class="news-logo" src={item.logo.src} alt={pick(item.logo.alt, lang)} />}
   </span>

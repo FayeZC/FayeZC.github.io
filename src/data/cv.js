@@ -71,8 +71,8 @@ export const experience = [
     when: { en: 'Nov 2026 – Present', zh: '2026.11 – 至今' },
     where: { en: 'New York, NY', zh: '美国纽约' },
     role: {
-      en: 'Supervisor: Prof. Ping Ji · Open-source tool (hidee.net)',
-      zh: '导师：纪平教授 · 开源工具（hidee.net）',
+      en: 'Supervisor: Prof. Ping Ji · Open-source tool (hidee.net) · Workshop paper (AAAI-27)',
+      zh: '导师：纪平教授 · 开源工具（hidee.net）· 研讨会论文（AAAI-27）',
     },
     bullets: [
       {
