@@ -97,8 +97,8 @@ export const experience = [
     when: { en: 'Mar 2026 – May 2026', zh: '2026.03 – 2026.05' },
     where: { en: 'New York, NY', zh: '美国纽约' },
     role: {
-      en: 'Self-initiated · Supervisor: Prof. Ping Ji · Two workshop papers (ACM CAIS 2026)',
-      zh: '自主发起 · 导师：纪平教授 · 两篇工作坊论文（ACM CAIS 2026）',
+      en: 'Supervisor: Prof. Ping Ji · Two workshop papers (ACM CAIS 2026)',
+      zh: '导师：纪平教授 · 两篇工作坊论文（ACM CAIS 2026）',
     },
     bullets: [
       {
