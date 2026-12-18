@@ -142,6 +142,13 @@ export const news = [
   {
     date: '2026-12',
     body: {
+      en: ['Our paper “Facts First, Tags Second: Protecting an Orchestrator Agent\'s Revocation Report Against Forged Worker Status” was accepted to AAAI-27 (', { text: 'LLM Agents Under Threat in Cyberspace', href: 'https://llm-agents-under-threat.github.io' }, ')!'],
+      zh: ['我们的论文 “Facts First, Tags Second: Protecting an Orchestrator Agent\'s Revocation Report Against Forged Worker Status” 被 AAAI-27（', { text: 'LLM Agents Under Threat in Cyberspace', href: 'https://llm-agents-under-threat.github.io' }, '）接收！'],
+    },
+  },
+  {
+    date: '2026-12',
+    body: {
       en: ['Our paper “Hidee: User-Side Control and Independent Evidence for AI Agents” was accepted to AAAI-27 (', { text: 'Who Does Your AI Agent Work For? A Workshop on Loyal Agents', href: 'https://loyalagents.github.io/aaai27/' }, ') as a lightning talk and poster!'],
       zh: ['好消息！我们的论文 “Hidee: User-Side Control and Independent Evidence for AI Agents” 被 AAAI-27（', { text: 'Who Does Your AI Agent Work For? A Workshop on Loyal Agents', href: 'https://loyalagents.github.io/aaai27/' }, '）接收，将以闪电报告和海报的形式展示！'],
     },

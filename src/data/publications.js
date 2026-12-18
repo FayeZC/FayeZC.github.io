@@ -26,6 +26,14 @@ export const me = 'Zhang, C.'
 export const publications = [
   {
     year: 2027,
+    authors: ['Liu, Y.', 'Zhang, C.', 'Tang, S.', 'Li, Y.', 'Shen, Y.'],
+    title: 'Facts First, Tags Second: Protecting an Orchestrator Agent\'s Revocation Report Against Forged Worker Status',
+    venue: 'AAAI Conference on Artificial Intelligence (AAAI-27), LAUT Workshop',
+    short: 'LAUT @ AAAI',
+    links: {},
+  },
+  {
+    year: 2027,
     authors: ['Zhang, C.', 'Ji, P.'],
     title: 'Hidee: User-Side Control and Independent Evidence for AI Agents',
     venue: 'AAAI Conference on Artificial Intelligence (AAAI-27), Loyal Agents Workshop (Lightning Talk and Poster)',
